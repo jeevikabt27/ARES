@@ -1,0 +1,97 @@
+
+SOLAR SYSTEM TARGET COMPENDIUM
+Source: NASA Planetary Fact Sheets, SBDB, IAU Minor Planet Center
+
+=== NEAR-EARTH ASTEROIDS (NEAs) ===
+
+Apophis (99942):
+  - Type: S-type (silicaceous)
+  - Diameter: ~370 m
+  - Semi-major axis: 0.922 AU
+  - Eccentricity: 0.191
+  - Inclination: 3.34°
+  - Orbital period: 323.7 days
+  - Close approach: April 13, 2029 — closest asteroid approach in recorded history (31,600 km from Earth)
+  - Mission heritage: None flown yet. ESA Ramses (2029) and NASA OSIRIS-APEX planned
+  - Science value: 2029 flyby will reveal surface changes from tidal forces — unique science opportunity
+  - Mission difficulty: LOW delta-v (similar orbit to Earth). Excellent first asteroid target.
+  - Delta-v to rendezvous: ~6,000 m/s from LEO (total, including Earth departure)
+
+Bennu (101955):
+  - Type: B-type (carbonaceous)
+  - Diameter: ~490 m
+  - Semi-major axis: 1.126 AU
+  - Eccentricity: 0.204
+  - Mission heritage: OSIRIS-REx (NASA, 2018-2023) — successful sample return (60g returned 2023)
+  - Science: Pristine carbonaceous material, organic compounds, hydrated minerals
+  - Lessons learned: Surface far bouldery than expected; vacuum mode sampling required
+
+Ryugu (162173):
+  - Type: Cg-type (carbonaceous)
+  - Diameter: ~900 m
+  - Mission heritage: Hayabusa2 (JAXA, 2018-2020) — 5.4g sample returned December 2020
+  - Science: Amino acids detected; oldest solar system material found
+
+=== MARS SYSTEM ===
+
+Mars:
+  - Semi-major axis: 1.524 AU
+  - Eccentricity: 0.093
+  - Inclination: 1.85°
+  - Orbital period: 686.97 days
+  - Gravity: 3.72 m/s² (38% of Earth)
+  - Atmosphere: 95.3% CO₂, 0.13% O₂, mean surface pressure 6.1 mbar
+  - Mission heritage: 50+ missions since 1960. Perseverance rover (2021–), InSight seismometer (2018–2022)
+  - Synodic period: 779.9 days — launch windows repeat every ~26 months
+
+Phobos:
+  - Orbit: 9,376 km from Mars centre (6,000 km above surface)
+  - Orbital period: 7.65 hours
+  - Size: 27×22×18 km (irregular)
+  - Composition: Likely captured asteroid, D-type
+  - Mission heritage: Soviet Phobos 1&2 (partial). MMX (JAXA, launch 2026) — sample return planned
+  - Science: Origin of Martian moons unclear (captured asteroid vs giant impact)
+
+=== OUTER SOLAR SYSTEM ===
+
+Europa (Jupiter's moon):
+  - Diameter: 3,121 km
+  - Orbital period: 3.55 days around Jupiter
+  - Distance from Sun: 5.2 AU (Jupiter)
+  - Key science: Subsurface liquid water ocean (confirmed), potential habitability
+  - Radiation: Extremely high — 540 krad per orbit inside radiation belts
+  - Mission heritage: Galileo (flybys). Europa Clipper (NASA, launch 2024) — 50 flybys planned
+  - Surface temp: -160°C
+  - Mission requirement: Radiation-hardened electronics mandatory (>300 krad tolerance)
+
+Titan (Saturn's moon):
+  - Diameter: 5,150 km
+  - Atmosphere: Dense nitrogen atmosphere, 1.5 bar (thicker than Earth's)
+  - Surface: Hydrocarbon lakes (methane/ethane), organic chemistry
+  - Mission heritage: Cassini-Huygens (ESA probe landed 2005). Dragonfly (NASA, launch 2028) — rotorcraft lander
+  - Key science: Prebiotic chemistry lab — similar to early Earth conditions
+
+Enceladus (Saturn's moon):
+  - Diameter: 504 km
+  - Key science: Active cryovolcanic geysers — water, organic molecules, hydrogen venting
+  - Mission heritage: Cassini direct plume sampling (2005-2017)
+  - Why important: Most accessible sample of a potentially habitable ocean in solar system
+
+=== INSTRUMENT PAYLOAD HERITAGE ===
+
+Cameras:
+  - MastCam-Z (Perseverance): 3.6 kg, 25W, stereo zoom 16-110mm
+  - OSIRIS-REx OCAMS: 1.8 kg, 9W, three-camera suite
+
+Spectrometers:
+  - CRISM (MRO): 33 kg, hyperspectral visible/IR — water mineral mapping
+  - VIMS (Cassini): 37 kg, visible+IR mapping spectrometer
+  - OVIRS (OSIRIS-REx): 5.1 kg, 8.5W, point spectrometer 0.4-4.3 μm
+
+Mass Spectrometers:
+  - INMS (Cassini): 9.25 kg, 27W — in situ gas composition
+  - SAM (Curiosity): 38 kg, 40W — comprehensive organics analysis
+
+Radar/Radio:
+  - SHARAD (MRO): 15 kg — subsurface penetrating radar to 1 km depth
+  - REASON (Europa Clipper): 7 kg — ice-penetrating radar

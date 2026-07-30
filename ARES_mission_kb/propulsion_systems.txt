@@ -1,0 +1,61 @@
+
+SPACECRAFT PROPULSION SYSTEMS
+Source: Adapted from Sutton & Biblarz — Rocket Propulsion Elements (9th ed.)
+        and Goebel & Katz — Fundamentals of Electric Propulsion (JPL)
+
+=== CHEMICAL PROPULSION ===
+1. Monopropellant (Hydrazine, N₂H₄)
+   - Isp: 220–235 s
+   - Thrust: 0.5–400 N
+   - Use: attitude control, small delta-v manoeuvres, small spacecraft
+   - Heritage: Virtually every interplanetary spacecraft (attitude thrusters)
+
+2. Bipropellant (NTO/MMH or LOX/LH₂)
+   - Isp: 300–340 s (NTO/MMH), 450 s (LOX/LH₂)
+   - Thrust: 5 N – 500 kN
+   - Use: major orbit insertions, large delta-v requirements
+   - Heritage: Mars Reconnaissance Orbiter (400N main engine), Cassini (445N)
+
+3. Solid Rocket Motors
+   - Isp: 280–295 s
+   - Use: orbit insertion kicks, apogee motors
+   - Limitation: single burn, cannot throttle or restart
+
+=== ELECTRIC PROPULSION ===
+1. Ion Thruster (Gridded Ion Engine, GIE)
+   - Isp: 3,000–10,000 s
+   - Thrust: 10–250 mN (very low)
+   - Power: 0.5–25 kW
+   - Use: cruise phase for fuel-efficient missions (long trip time accepted)
+   - Heritage: Dawn (NSTAR), Hayabusa (μ10), BepiColombo (T6)
+   - Key trade: High Isp = huge fuel saving but trip time increases 2–5×
+
+2. Hall Effect Thruster (HET)
+   - Isp: 1,500–3,000 s
+   - Thrust: 0.1–1.5 N
+   - Power: 1–20 kW
+   - Heritage: NASA's AEPS (Gateway), commercial GEO satellites
+   - Advantage over GIE: higher thrust density, simpler
+
+3. Solar Electric Propulsion (SEP)
+   - Combines ion/Hall thrusters with large solar arrays
+   - Effective only inside ~4 AU (solar flux must be adequate)
+   - Heritage: Dawn (SEP to Vesta and Ceres — first mission to orbit two extraterrestrial bodies)
+   - Not suitable for outer solar system without RTG power
+
+=== PROPULSION SELECTION GUIDE ===
+- Short missions (<3yr), high delta-v needed → Chemical bipropellant
+- Long missions (>5yr), fuel efficiency critical, time not pressing → Ion/Hall
+- Asteroid sample return → Chemical for proximity ops, SEP for cruise
+- Outer solar system (>5 AU) → Chemical + gravity assists (no solar power)
+- Landers → Chemical (precise throttling, reliability required)
+
+=== SPECIFIC IMPULSE AND PROPELLANT MASS ===
+Tsiolkovsky Rocket Equation:
+  Δv = Isp × g₀ × ln(m_initial / m_final)
+  where g₀ = 9.80665 m/s²
+
+For a 500 kg spacecraft needing 2 km/s Δv:
+  - Hydrazine (Isp=230s): propellant = 353 kg (41% of launch mass)
+  - Bipropellant (Isp=320s): propellant = 237 kg (32% of launch mass)
+  - Ion thruster (Isp=3000s): propellant = 32 kg (6% of launch mass!)

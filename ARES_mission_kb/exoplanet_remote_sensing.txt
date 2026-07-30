@@ -1,0 +1,67 @@
+
+EXOPLANET REMOTE SENSING MISSION DESIGN
+Source: NASA Exoplanet Science Institute, Decadal Survey on Astronomy 2020
+
+=== WHY WE CANNOT SEND SPACECRAFT TO EXOPLANETS ===
+The nearest star system (Alpha Centauri, 4.37 ly) is 275,000 AU away.
+At New Horizons' speed (15 km/s), travel time = ~75,000 years.
+Even at 10% of light speed (Project Starshot concept), travel time = 44 years.
+Current propulsion: NO physical spacecraft mission to exoplanets is feasible in 21st century.
+
+INSTEAD: We design telescope missions that characterise exoplanets remotely.
+
+=== OBSERVATION TECHNIQUES ===
+
+1. Transit Spectroscopy
+   - Observe star during planet transit → starlight filtered through planet's atmosphere
+   - Reveals: atmospheric composition (H₂O, CO₂, CH₄, O₂, O₃)
+   - Best for: Large planets close to bright stars (hot Jupiters, warm sub-Neptunes)
+   - Instrument: NIRSpec/NIRISS (JWST), Ariel (ESA 2029)
+
+2. Direct Imaging
+   - Block starlight with coronagraph, image planet directly
+   - Requires: contrast ratio of 10⁻¹⁰ (Earth around Sun at 10 pc)
+   - Achievable with: Habitable Worlds Observatory (proposed, 2040s)
+   - Current capability: Giant planets only (GJ 504b, HR 8799 system)
+
+3. Radial Velocity (RV) Follow-up
+   - Doppler wobble gives planet mass (minimum)
+   - Combined with transit: get density → rocky vs gaseous
+   - Required precision: ~0.1 m/s for Earth analogues
+
+4. Atmospheric Characterisation Priority Targets
+   TRAPPIST-1 e, f, g: 3 planets in habitable zone, 12 ly away, M-dwarf host
+   LHS 1140 b: Super-Earth in HZ, 41 ly away, excellent RV data
+   K2-18 b: Sub-Neptune, possible hycean world, JWST CO₂ and CH₄ detected (2023)
+   Proxima Centauri b: Nearest HZ planet (4.24 ly), no confirmed transits
+
+=== BIOSIGNATURE GASES ===
+Oxygen (O₂): Produced by photosynthesis. Detectable via 0.76μm A-band
+Ozone (O₃): UV shield. Indicates O₂ has persisted long term
+Methane (CH₄): Abiotic sources exist but CH₄ + O₂ together = strong biosignature
+Nitrous oxide (N₂O): Predominantly biological source
+Dimethyl sulfide (DMS): Ocean biological marker (tentative in K2-18b, 2023)
+
+=== MISSION DESIGN FOR EXOPLANET SCIENCE ===
+Your assistant will design the TELESCOPE MISSION, not a spacecraft mission.
+
+Key design parameters:
+1. Primary mirror diameter (determines sensitivity and angular resolution)
+   - JWST: 6.5m (infrared, L2 orbit)
+   - HWO concept: 6-8m (UV/optical/IR, L2)
+   - Ariel: 1.1×0.73m (IR transit spectroscopy only)
+
+2. Coronagraph contrast requirement
+   - Earth analogue: 10⁻¹⁰ contrast at 100 mas separation
+   - Currently achievable: 10⁻⁸ (Hubble, Roman)
+   - Target (HWO): 10⁻¹⁰ with star shade
+
+3. Orbit selection
+   - L2 (Sun-Earth): Stable thermal environment, full sky access. Used by JWST.
+   - Low-Earth Orbit: Serviceable, interrupted observations. Used by Hubble.
+
+4. Instrument suite for exoplanet mission:
+   - Transit spectrograph: Covers 0.5–11 μm (biosignature range)
+   - Coronagraph: Starlight suppression for direct imaging
+   - High-resolution spectrograph: R>100,000 for RV follow-up
+   - Fine guidance sensor: Pointing stability <1 milliarcsecond

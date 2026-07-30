@@ -1,0 +1,70 @@
+
+MISSION HERITAGE CASE STUDIES
+Source: NASA/ESA/JAXA mission reports, JPL Technical Reports
+
+=== OSIRIS-REx / OSIRIS-APEX (NASA) ===
+Target: Bennu → Apophis
+Launch: September 2016 | Bennu arrival: Dec 2018 | Sample return: Sep 2023
+Delta-v used: ~1.1 km/s proximity operations + Earth return
+Key lessons:
+1. Bennu surface far bouldery than radar predicted — site selection took 1.5 years extra
+2. Touch-and-go (TAG) sampling worked in vacuum; fired nitrogen gas stirred up 60g of material
+3. Spacecraft survived much higher surface activity (particle ejections) than expected
+4. After sample return, spacecraft redirected to Apophis rendezvous (April 2029)
+Relevance: Any NEO sample return should baseline TAG mechanism; budget 12–18 months for site characterisation
+
+=== DAWN (NASA) ===
+Target: Vesta (2011-2012), Ceres (2015-2018)
+Propulsion: Solar electric propulsion (NSTAR ion thrusters, Isp=3,100s)
+Delta-v achieved: ~11 km/s over mission lifetime (impossible with chemical propulsion at this mass)
+Key lessons:
+1. SEP enables missions to multiple targets — unique capability
+2. Ion propulsion requires patience: 2.5 years Vesta-to-Ceres transfer vs months for chemical
+3. Vesta: differentiated rocky body with basaltic surface. Ceres: ice-rich, active bright spots (Occator crater)
+4. Solar power degraded at Ceres (2.77 AU) — reduced operations tempo
+Relevance: Any asteroid belt mission should consider SEP. Dual-target missions now proven feasible.
+
+=== CASSINI-HUYGENS (NASA/ESA) ===
+Target: Saturn system
+Launch: October 1997 | Saturn arrival: July 2004 | End: September 2017
+Trajectory: Venus×2 → Earth → Jupiter gravity assists (adds 3.5 km/s effectively free)
+Mass: 5,650 kg (heaviest interplanetary spacecraft before JWST)
+Key lessons:
+1. Grand tour with 4 gravity assists saved ~2 km/s delta-v — worth the 7-year travel time
+2. Titan's dense atmosphere made it the best landing target without airbags
+3. Enceladus plumes discovered in 2005 — changed mission priority dynamically
+4. End of mission: intentional Saturn atmospheric entry to prevent Enceladus/Titan contamination (planetary protection)
+Relevance: Gravity assist trajectories are worth modelling early. Planetary protection is a hard constraint.
+
+=== HAYABUSA2 (JAXA) ===
+Target: Ryugu
+Launch: December 2014 | Ryugu arrival: June 2018 | Sample return: December 2020
+Propulsion: Ion engines (cruise) + chemical (proximity)
+Sample mass: 5.4g (target was 0.1g!)
+Key lessons:
+1. Two touch-downs: one surface, one subsurface (after impactor created artificial crater)
+2. Sample canister redesigned after Hayabusa-1 leak — hermetic seal critical
+3. Ryugu more porous and dark than expected (geometric albedo = 0.045)
+4. 23 amino acids found in returned sample — confirms organic chemistry in C-type asteroids
+Relevance: Underground sampling via impactor is proven. Organic-rich carbonaceous targets are scientifically highest priority.
+
+=== NEW HORIZONS (NASA) ===
+Target: Pluto (2015), Arrokoth 2014 MU69 (2019)
+Launch: January 2006 | Pluto flyby: July 2015
+Velocity: 15 km/s at Pluto (too fast to orbit — pure flyby)
+Key lessons:
+1. At 33 AU, 1-way light time = 4.5 hours — full autonomy required
+2. Data return at Pluto: 1-4 kbits/s — took 15 months to downlink all data
+3. Pluto far more geologically active than expected (nitrogen glaciers, atmospheric haze)
+4. KBO target selection from Hubble mid-mission — mission extended opportunistically
+Relevance: Outer solar system requires autonomous ops planning. Data rates at >10 AU are severely limited.
+
+=== MARS SCIENCE LABORATORY / CURIOSITY (NASA) ===
+Landing: August 2012 | Still operating 2024
+Entry: Sky crane landing system (complex, worked first time)
+Key lessons:
+1. Sky crane now baseline for heavy Mars landers
+2. Radiation at surface: 300 mrad/year (habitable zone reference: ~0.3 mSv/year)
+3. Methane detections: seasonal, unexplained — active geochemistry or contamination?
+4. Gale crater layered sediments: 3 billion years of habitability evidence
+Relevance: Mars surface entry is solved problem. Methane mystery drives next lander priority.

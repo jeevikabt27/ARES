@@ -1,0 +1,60 @@
+
+SPACE MISSION DESIGN FUNDAMENTALS
+Source: Adapted from Wertz, Everett & Puschell — Space Mission Engineering (2011)
+
+=== DELTA-V BUDGETS ===
+A delta-v budget is the total velocity change a spacecraft must achieve across all manoeuvres.
+Typical budgets for solar system missions:
+- Low Earth Orbit insertion:        ~9,400 m/s (from ground)
+- Trans-Lunar Injection (TLI):      ~3,150 m/s (from LEO)
+- Lunar Orbit Insertion (LOI):      ~  900 m/s
+- Mars Transfer Injection:          ~3,600 m/s (from LEO)
+- Mars Orbit Insertion (MOI):       ~  900 m/s
+- Asteroid rendezvous (NEO):        ~  500–6,000 m/s (highly variable, depends on target)
+- Jupiter transfer (from Earth):    ~6,100 m/s
+- Saturn transfer (from Earth):     ~7,000 m/s
+
+Rule of thumb: Include 10–20% margin on all delta-v estimates for residual errors and off-nominal events.
+
+=== SPACECRAFT MASS BUDGET ===
+Mass breakdown for a typical small science spacecraft (200–500 kg class):
+- Structure:           20–25% of dry mass
+- Propulsion system:   15–20% of dry mass (tanks, thrusters, plumbing)
+- Power (solar arrays + battery): 15–20%
+- ADCS:                 5–10%
+- Communications:       5–8%
+- Command & Data Handling: 4–6%
+- Thermal control:      5–8%
+- Science payload:     15–25% (the reason we go!)
+- System margin:       20% minimum (NASA standard for Phase A)
+
+=== LAUNCH VEHICLE SELECTION ===
+Key parameter: C3 (characteristic energy, km²/s²)
+C3 = v_infinity² where v_infinity = hyperbolic excess speed beyond Earth's sphere of influence.
+C3 = 0:  barely escaping Earth (no excess — gravity assist only)
+C3 = 8:  approximate minimum for Mars transfer
+C3 = 15: Asteroid belt missions
+C3 = 80: Jupiter fast transfer
+C3 = 100+: Outer solar system
+
+Falcon Heavy (expendable) performance at C3:
+  C3=0:  26,700 kg
+  C3=10: 16,800 kg
+  C3=20: 11,000 kg
+  C3=30:  7,200 kg
+  C3=60:  1,800 kg
+
+=== MISSION PHASES ===
+Phase 0: Mission concept (paper study)
+Phase A: Concept & technology development
+Phase B: Preliminary design & technology completion
+Phase C: Final design & fabrication
+Phase D: System assembly, integration & test
+Phase E: Operations & sustainment
+Phase F: Closeout
+
+=== COST TIERS (NASA) ===
+SIMPLEx:    < $55M (excludes launch)
+Discovery:  < $300M (excludes launch)
+New Frontiers: ~$1B (excludes launch)
+Flagship:   > $3B (e.g., Cassini, James Webb)
